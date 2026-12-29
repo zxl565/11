@@ -1,0 +1,25 @@
+{
+    "name": "数据填报统计系统",
+    "appid": "",
+    "description": "uni-app 移动端：登录、数据填报（含图片上传）、我的填报与审核状态查看",
+    "versionName": "1.0.0",
+    "versionCode": "100",
+    "transformPx": false,
+    "app-plus": {
+        "usingComponents": true,
+        "nvueStyleCompiler": "uni-app",
+        "compilerVersion": 3
+    },
+    "quickapp": {},
+    "mp-weixin": {
+        "appid": "",
+        "setting": {
+            "urlCheck": false
+        },
+        "usingComponents": true
+    },
+    "h5": {
+        "title": "数据填报统计系统"
+    },
+    "vueVersion": "3"
+}

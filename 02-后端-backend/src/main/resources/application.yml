@@ -1,0 +1,34 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/report_system?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: "123456"
+  servlet:
+    multipart:
+      # 文件上传大小限制（评分表：文件大小限制优化策略）
+      max-file-size: 5MB
+      max-request-size: 10MB
+  jackson:
+    # 统一时间返回格式（东八区），前端直接展示创建时间
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+
+mybatis:
+  configuration:
+    # 下划线转驼峰：report_data -> reportDate 等
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# 自定义配置
+report:
+  jwt:
+    # JWT 密钥与有效期
+    secret: report-system-secret-key-2026
+    expire-hours: 24
+  upload:
+    # 图片保存目录（相对项目运行目录）
+    dir: uploads

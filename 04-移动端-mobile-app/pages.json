@@ -1,0 +1,50 @@
+{
+    "pages": [
+        {
+            "path": "pages/login/login",
+            "style": {
+                "navigationBarTitleText": "用户登录",
+                "navigationBarBackgroundColor": "#2b7cff",
+                "navigationBarTextStyle": "white"
+            }
+        },
+        {
+            "path": "pages/index/index",
+            "style": {
+                "navigationBarTitleText": "数据填报",
+                "navigationBarBackgroundColor": "#2b7cff",
+                "navigationBarTextStyle": "white"
+            }
+        },
+        {
+            "path": "pages/mine/mine",
+            "style": {
+                "navigationBarTitleText": "我的填报",
+                "navigationBarBackgroundColor": "#2b7cff",
+                "navigationBarTextStyle": "white"
+            }
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "white",
+        "navigationBarTitleText": "数据填报统计系统",
+        "navigationBarBackgroundColor": "#2b7cff",
+        "backgroundColor": "#f5f6fa"
+    },
+    "tabBar": {
+        "color": "#8a8f99",
+        "selectedColor": "#2b7cff",
+        "backgroundColor": "#ffffff",
+        "borderStyle": "black",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "text": "填报"
+            },
+            {
+                "pagePath": "pages/mine/mine",
+                "text": "我的"
+            }
+        ]
+    }
+}
